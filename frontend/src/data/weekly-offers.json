@@ -1,13 +1,13 @@
 {
-  "syncedAt": "2026-12-01T01:26:13.325Z",
+  "syncedAt": "2026-12-02T01:36:59.060Z",
   "source": "weekly_flyer_engine_v2",
   "attribution": "Flyer-sourced prices from improved OCR matching + curated leaflet hotspots. Store tweaks create cross-chain spread for Smart Basket.",
   "stores": {
     "carrefour": {
       "start_date": "2026-11-25",
       "end_date": "2026-12-01",
-      "title_en": "Carrefour 25 November 1 December 2026",
-      "title_ar": "عروض كارفور — 2026-11-25 إلى 2026-12-01",
+      "title_en": "Carrefour 30 November 2026",
+      "title_ar": "عروض كارفور",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -120,10 +120,10 @@
       ]
     },
     "lulu": {
-      "start_date": "2026-11-29",
-      "end_date": "2026-12-31",
-      "title_en": "Lulu 29 November 31 December 2026",
-      "title_ar": "عروض لولو — 2026-11-29 إلى 2026-12-31",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "title_en": "Lulu 2 8 December 2026",
+      "title_ar": "عروض لولو — 2026-12-02 إلى 2026-12-08",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -236,10 +236,10 @@
       ]
     },
     "panda": {
-      "start_date": "2026-11-25",
-      "end_date": "2026-12-01",
-      "title_en": "Panda Weekly 25 November 1 December 2026",
-      "title_ar": "عروض بنده — 2026-11-25 إلى 2026-12-01",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "title_en": "Panda Weekly 2 8 December 2026",
+      "title_ar": "عروض بنده — 2026-12-02 إلى 2026-12-08",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -468,10 +468,10 @@
       ]
     },
     "tamimi": {
-      "start_date": "2026-11-25",
-      "end_date": "2026-12-01",
-      "title_en": "Tamimi Markets 25 November 1 December 2026",
-      "title_ar": "عروض التميمي — 2026-11-25 إلى 2026-12-01",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "title_en": "Tamimi Markets 2 8 December 2026",
+      "title_ar": "عروض التميمي — 2026-12-02 إلى 2026-12-08",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -584,10 +584,10 @@
       ]
     },
     "othaim": {
-      "start_date": "2026-11-25",
-      "end_date": "2026-12-01",
-      "title_en": "Othaim 25 November 1 December 2026",
-      "title_ar": "عروض العثيم — 2026-11-25 إلى 2026-12-01",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "title_en": "Othaim Corner 2 8 December 2026",
+      "title_ar": "عروض العثيم — 2026-12-02 إلى 2026-12-08",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -700,10 +700,10 @@
       ]
     },
     "nesto": {
-      "start_date": "2026-11-24",
-      "end_date": "2026-12-01",
-      "title_en": "Nesto The Anniversary Celebration Continues Villagio Mall 24 November 1 December 2026",
-      "title_ar": "عروض نستو — 2026-11-24 إلى 2026-12-01",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-08",
+      "title_en": "Nesto Winter Wonder Deals At Nesto Villagio Mall 1 8 December 2026",
+      "title_ar": "عروض نستو — 2026-12-01 إلى 2026-12-08",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
