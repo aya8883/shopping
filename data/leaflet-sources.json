@@ -7,7 +7,7 @@
       "title_ar": "عروض كارفور — 2026-12-02 إلى 2026-12-08",
       "start_date": "2026-12-02",
       "end_date": "2026-12-08",
-      "discoveredAt": "2026-12-04T07:38:51.734Z",
+      "discoveredAt": "2026-12-04T20:31:15.563Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/carrefour-2-8-december-2026/",
       "pages": [
         {
@@ -16,10 +16,14 @@
         },
         {
           "page_number": 2,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/carrefour-2-8-december-2026-2-782x1024.jpg"
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/carrefour-2-8-december-2026-6-819x1024.jpg"
         },
         {
           "page_number": 3,
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/carrefour-2-8-december-2026-2-782x1024.jpg"
+        },
+        {
+          "page_number": 4,
           "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/carrefour-2-8-december-2026-5-819x1024.jpg"
         }
       ],
@@ -31,7 +35,7 @@
       "title_ar": "عروض لولو — 2026-12-02 إلى 2026-12-08",
       "start_date": "2026-12-02",
       "end_date": "2026-12-08",
-      "discoveredAt": "2026-12-04T07:38:51.734Z",
+      "discoveredAt": "2026-12-04T20:31:15.563Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/lulu-2-8-december-2026/",
       "pages": [
         {
@@ -55,7 +59,7 @@
       "title_ar": "عروض بنده — 2026-12-02 إلى 2026-12-08",
       "start_date": "2026-12-02",
       "end_date": "2026-12-08",
-      "discoveredAt": "2026-12-04T07:38:51.734Z",
+      "discoveredAt": "2026-12-04T20:31:15.563Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/panda-weekly-2-8-december-2026/",
       "pages": [
         {
@@ -71,7 +75,7 @@
       "title_ar": "عروض الدانوب — 2026-12-02 إلى 2026-12-15",
       "start_date": "2026-12-02",
       "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-04T07:38:51.734Z",
+      "discoveredAt": "2026-12-04T20:31:15.563Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/danube-western-region-2-15-december-2026/",
       "pages": [
         {
@@ -87,7 +91,7 @@
       "title_ar": "عروض التميمي — 2026-12-02 إلى 2026-12-09",
       "start_date": "2026-12-02",
       "end_date": "2026-12-09",
-      "discoveredAt": "2026-12-04T07:38:51.734Z",
+      "discoveredAt": "2026-12-04T20:31:15.563Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/tamimi-markets-2-9-december-2026/",
       "pages": [
         {
@@ -103,7 +107,7 @@
       "title_ar": "عروض العثيم — 2026-12-02 إلى 2026-12-08",
       "start_date": "2026-12-02",
       "end_date": "2026-12-08",
-      "discoveredAt": "2026-12-04T07:38:51.734Z",
+      "discoveredAt": "2026-12-04T20:31:15.563Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/othaim-corner-2-8-december-2026/",
       "pages": [
         {
@@ -119,7 +123,7 @@
       "title_ar": "عروض نستو — 2026-12-01 إلى 2026-12-08",
       "start_date": "2026-12-01",
       "end_date": "2026-12-08",
-      "discoveredAt": "2026-12-04T07:38:51.734Z",
+      "discoveredAt": "2026-12-04T20:31:15.563Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/nesto-winter-wonder-deals-at-nesto-villagio-mall-1-8-december-2026/",
       "pages": [
         {
@@ -135,7 +139,7 @@
       "title_ar": "عروض المزرعة — 2026-12-03 إلى 2026-12-10",
       "start_date": "2026-12-03",
       "end_date": "2026-12-10",
-      "discoveredAt": "2026-12-04T07:38:51.734Z",
+      "discoveredAt": "2026-12-04T20:31:15.563Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/farm-superstores-3-10-december-2026/",
       "pages": [
         {
@@ -155,7 +159,7 @@
       "title_ar": "عروض بن داود — 2026-12-02 إلى 2026-12-08",
       "start_date": "2026-12-02",
       "end_date": "2026-12-08",
-      "discoveredAt": "2026-12-04T07:38:51.734Z",
+      "discoveredAt": "2026-12-04T20:31:15.563Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/bindawood-western-region-weekly-offers-2-8-december-2026/",
       "pages": [
         {
@@ -166,5 +170,5 @@
       "page_source": "3orod"
     }
   },
-  "discoveredAt": "2026-12-04T07:38:51.734Z"
+  "discoveredAt": "2026-12-04T20:31:15.563Z"
 }
