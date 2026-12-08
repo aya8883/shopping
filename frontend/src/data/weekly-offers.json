@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T01:33:48.004Z",
+  "syncedAt": "2026-12-08T17:53:47.264Z",
   "source": "weekly_flyer_engine_v2",
   "attribution": "Flyer-sourced prices from improved OCR matching + curated leaflet hotspots. Store tweaks create cross-chain spread for Smart Basket.",
   "stores": {
@@ -469,9 +469,9 @@
     },
     "tamimi": {
       "start_date": "2026-12-02",
-      "end_date": "2026-12-09",
-      "title_en": "Tamimi Markets 2 9 December 2026",
-      "title_ar": "عروض التميمي — 2026-12-02 إلى 2026-12-09",
+      "end_date": "2026-12-08",
+      "title_en": "Tamimi Markets 2 8 December 2026",
+      "title_ar": "عروض التميمي — 2026-12-02 إلى 2026-12-08",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
