@@ -1,13 +1,13 @@
 {
-  "syncedAt": "2026-12-09T03:27:38.736Z",
+  "syncedAt": "2026-12-09T20:14:56.608Z",
   "source": "weekly_flyer_engine_v2",
   "attribution": "Flyer-sourced prices from improved OCR matching + curated leaflet hotspots. Store tweaks create cross-chain spread for Smart Basket.",
   "stores": {
     "carrefour": {
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-09",
-      "title_en": "Carrefour 2 9 December 2026",
-      "title_ar": "عروض كارفور — 2026-12-02 إلى 2026-12-09",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-15",
+      "title_en": "Carrefour 9 15 December 2026",
+      "title_ar": "عروض كارفور — 2026-12-09 إلى 2026-12-15",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -352,10 +352,10 @@
       ]
     },
     "danube": {
-      "start_date": "2026-12-02",
+      "start_date": "2026-12-09",
       "end_date": "2026-12-15",
-      "title_en": "Danube Western Region 2 15 December 2026",
-      "title_ar": "عروض الدانوب — 2026-12-02 إلى 2026-12-15",
+      "title_en": "Danube Western Region Weekly 9 15 December 2026",
+      "title_ar": "عروض الدانوب — 2026-12-09 إلى 2026-12-15",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -932,10 +932,10 @@
       ]
     },
     "bindawood": {
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-08",
-      "title_en": "Bindawood Western Region Weekly Offers 2 8 December 2026",
-      "title_ar": "عروض بن داود — 2026-12-02 إلى 2026-12-08",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-15",
+      "title_en": "Bindawood Riyadh Weekly 9 15 December 2026",
+      "title_ar": "عروض بن داود — 2026-12-09 إلى 2026-12-15",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
