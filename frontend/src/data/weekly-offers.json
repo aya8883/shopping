@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T20:14:56.608Z",
+  "syncedAt": "2026-12-10T13:36:58.776Z",
   "source": "weekly_flyer_engine_v2",
   "attribution": "Flyer-sourced prices from improved OCR matching + curated leaflet hotspots. Store tweaks create cross-chain spread for Smart Basket.",
   "stores": {
@@ -120,10 +120,10 @@
       ]
     },
     "lulu": {
-      "start_date": "2026-11-29",
-      "end_date": "2026-12-31",
-      "title_en": "Lulu 29 November 31 December 2026",
-      "title_ar": "عروض لولو — 2026-11-29 إلى 2026-12-31",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-12",
+      "title_en": "Lulu 10 12 December 2026",
+      "title_ar": "عروض لولو — 2026-12-10 إلى 2026-12-12",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -816,10 +816,10 @@
       ]
     },
     "farm": {
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-15",
-      "title_en": "Farm Superstores Weekly 9 15 December 2026",
-      "title_ar": "عروض المزرعة — 2026-12-09 إلى 2026-12-15",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-17",
+      "title_en": "Farm Superstores 10 17 December 2026",
+      "title_ar": "عروض المزرعة — 2026-12-10 إلى 2026-12-17",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -934,7 +934,7 @@
     "bindawood": {
       "start_date": "2026-12-09",
       "end_date": "2026-12-15",
-      "title_en": "Bindawood Riyadh Weekly 9 15 December 2026",
+      "title_en": "Bindawood Western Region Weekly Offers 9 15 December 2026",
       "title_ar": "عروض بن داود — 2026-12-09 إلى 2026-12-15",
       "offers": [
         {
