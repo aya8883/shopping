@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-11T09:02:04.426Z",
+  "syncedAt": "2026-12-12T05:27:50.123Z",
   "attribution": "Weekly flyer images from FullFlyer/ilofo when current; otherwise 3orod.net store weeklies. Product grid prices remain illustrative until retailer feeds are connected.",
   "stores": {
     "carrefour": {
@@ -8,7 +8,7 @@
       "title_ar": "عروض كارفور — 2026-12-09 إلى 2026-12-15",
       "start_date": "2026-12-09",
       "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-11T09:02:04.396Z",
+      "discoveredAt": "2026-12-12T05:27:50.096Z",
       "fullflyerUrl": "https://www.fullflyer.com/sa-en-offers/carrefour/catalogs/89808-pdf",
       "catalog_id": "89808",
       "pages": [
@@ -44,7 +44,7 @@
       "title_ar": "عروض لولو — 2026-12-09 إلى 2026-12-15",
       "start_date": "2026-12-09",
       "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-11T09:02:04.396Z",
+      "discoveredAt": "2026-12-12T05:27:50.096Z",
       "fullflyerUrl": "https://www.fullflyer.com/sa-en-offers/lulu/catalogs/89805-pdf",
       "catalog_id": "89805",
       "pages": [
@@ -80,7 +80,7 @@
       "title_ar": "عروض بنده — 2026-12-09 إلى 2026-12-15",
       "start_date": "2026-12-09",
       "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-11T09:02:04.396Z",
+      "discoveredAt": "2026-12-12T05:27:50.096Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/panda-weekly-9-15-december-2026/",
       "pages": [
         {
@@ -96,7 +96,7 @@
       "title_ar": "عروض الدانوب — 2026-12-09 إلى 2026-12-15",
       "start_date": "2026-12-09",
       "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-11T09:02:04.396Z",
+      "discoveredAt": "2026-12-12T05:27:50.096Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/danube-western-region-weekly-9-15-december-2026/",
       "pages": [
         {
@@ -112,7 +112,7 @@
       "title_ar": "عروض التميمي — 2026-12-09 إلى 2026-12-15",
       "start_date": "2026-12-09",
       "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-11T09:02:04.396Z",
+      "discoveredAt": "2026-12-12T05:27:50.096Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/tamimi-markets-9-15-december-2026/",
       "pages": [
         {
@@ -128,16 +128,20 @@
     },
     "othaim": {
       "officialUrl": "https://www.othaimmarkets.com/",
-      "title_en": "Othaim Corner 9 15 December 2026",
+      "title_en": "Othaim 9 15 December 2026",
       "title_ar": "عروض العثيم — 2026-12-09 إلى 2026-12-15",
       "start_date": "2026-12-09",
       "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-11T09:02:04.396Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/othaim-corner-9-15-december-2026/",
+      "discoveredAt": "2026-12-12T05:27:50.096Z",
+      "fullflyerUrl": "https://3orod.net/sa/offers/othaim-9-15-december-2026/",
       "pages": [
         {
           "page_number": 1,
           "image_url": "/leaflets/othaim/page-1.jpg"
+        },
+        {
+          "page_number": 2,
+          "image_url": "/leaflets/othaim/page-2.jpg"
         }
       ],
       "page_source": "official_override"
@@ -148,7 +152,7 @@
       "title_ar": "عروض نستو — 2026-12-09 إلى 2026-12-15",
       "start_date": "2026-12-09",
       "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-11T09:02:04.396Z",
+      "discoveredAt": "2026-12-12T05:27:50.096Z",
       "fullflyerUrl": "https://www.fullflyer.com/sa-en-offers/nesto/catalogs/89815-pdf",
       "catalog_id": "89815",
       "pages": [
@@ -184,7 +188,7 @@
       "title_ar": "عروض المزرعة — 2026-12-10 إلى 2026-12-17",
       "start_date": "2026-12-10",
       "end_date": "2026-12-17",
-      "discoveredAt": "2026-12-11T09:02:04.396Z",
+      "discoveredAt": "2026-12-12T05:27:50.096Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/farm-superstores-10-17-december-2026/",
       "pages": [
         {
@@ -204,7 +208,7 @@
       "title_ar": "عروض بن داود — 2026-12-09 إلى 2026-12-15",
       "start_date": "2026-12-09",
       "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-11T09:02:04.396Z",
+      "discoveredAt": "2026-12-12T05:27:50.096Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/bindawood-western-region-weekly-offers-9-15-december-2026/",
       "pages": [
         {
