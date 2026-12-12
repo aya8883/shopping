@@ -1,12 +1,12 @@
 {
-  "syncedAt": "2026-12-12T05:27:52.193Z",
+  "syncedAt": "2026-12-12T21:47:46.979Z",
   "source": "weekly_flyer_engine_v2",
   "attribution": "Flyer-sourced prices from improved OCR matching + curated leaflet hotspots. Store tweaks create cross-chain spread for Smart Basket.",
   "stores": {
     "carrefour": {
       "start_date": "2026-12-09",
       "end_date": "2026-12-15",
-      "title_en": "Annual Celebration Offers in Carrefour Saudi Arabia from 9 to 15 December 2026",
+      "title_en": "Carrefour 9 15 December 2026",
       "title_ar": "عروض كارفور — 2026-12-09 إلى 2026-12-15",
       "offers": [
         {
@@ -120,10 +120,10 @@
       ]
     },
     "lulu": {
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-15",
-      "title_en": "Symptoms of Andropause in Lulu Saudi Arabia from 9 to 15 December 2026",
-      "title_ar": "عروض لولو — 2026-12-09 إلى 2026-12-15",
+      "start_date": "2026-11-29",
+      "end_date": "2026-12-31",
+      "title_en": "Lulu 29 November 31 December 2026",
+      "title_ar": "عروض لولو — 2026-11-29 إلى 2026-12-31",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -700,10 +700,10 @@
       ]
     },
     "nesto": {
-      "start_date": "2026-12-09",
+      "start_date": "2026-12-08",
       "end_date": "2026-12-15",
-      "title_en": "A huge drop in prices. in Nesto Saudi Arabia from 9 to 15 December 2026",
-      "title_ar": "عروض نستو — 2026-12-09 إلى 2026-12-15",
+      "title_en": "Nesto Mega Price Drop At Nesto Villagio Mall 8 15 December 2026",
+      "title_ar": "عروض نستو — 2026-12-08 إلى 2026-12-15",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
