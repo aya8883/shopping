@@ -3,172 +3,130 @@
   "stores": {
     "carrefour": {
       "officialUrl": "https://www.carrefourksa.com/mafsau/en/c/Offers",
-      "title_en": "Carrefour 9 15 December 2026",
-      "title_ar": "عروض كارفور — 2026-12-09 إلى 2026-12-15",
+      "title_en": "Carrefour 9 16 December 2026",
+      "title_ar": "عروض كارفور — 2026-12-09 إلى 2026-12-16",
       "start_date": "2026-12-09",
-      "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-15T09:44:11.913Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/carrefour-9-15-december-2026/",
+      "end_date": "2026-12-16",
+      "discoveredAt": "2026-12-16T05:44:53.757Z",
+      "fullflyerUrl": "https://3orod.net/sa/offers/carrefour-9-16-december-2026/",
       "pages": [
         {
           "page_number": 1,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/carrefour-9-15-december-2026-1200x1500.jpg"
-        },
-        {
-          "page_number": 2,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/carrefour-9-15-december-2026-3-819x1024.jpg"
-        },
-        {
-          "page_number": 3,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/carrefour-9-15-december-2026-2-783x1024.jpg"
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/carrefour-9-16-december-2026-1200x1503.jpg"
         }
       ],
       "page_source": "3orod"
     },
     "lulu": {
       "officialUrl": "https://www.luluhypermarket.com/en-sa/promotions",
-      "title_en": "Lulu 7 30 December 2026",
-      "title_ar": "عروض لولو — 2026-12-07 إلى 2026-12-30",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-30",
-      "discoveredAt": "2026-12-15T09:44:11.913Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/lulu-7-30-december-2026/",
-      "pages": [
-        {
-          "page_number": 1,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/lulu-7-30-december-2026-1200x1499.jpg"
-        }
-      ],
-      "page_source": "3orod"
+      "title_en": "Eid al-Fitr Week Offers in Lulu Saudi Arabia from 13 to 19 December 2026",
+      "title_ar": "عروض لولو — 2026-12-13 إلى 2026-12-19",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-19",
+      "discoveredAt": "2026-12-16T05:44:53.757Z",
+      "fullflyerUrl": "https://www.fullflyer.com/sa-en-offers/lulu/catalogs/90150-pdf",
+      "catalog_id": "90150"
     },
     "panda": {
       "officialUrl": "https://www.panda.com.sa/en/offers",
-      "title_en": "Panda Weekly 9 15 December 2026",
-      "title_ar": "عروض بنده — 2026-12-09 إلى 2026-12-15",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-15T09:44:11.913Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/panda-weekly-9-15-december-2026/",
+      "title_en": "Panda Weekly 16 22 December 2026",
+      "title_ar": "عروض بنده — 2026-12-16 إلى 2026-12-22",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "discoveredAt": "2026-12-16T05:44:53.757Z",
+      "fullflyerUrl": "https://3orod.net/sa/offers/panda-weekly-16-22-december-2026/",
       "pages": [
         {
           "page_number": 1,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/panda-weekly-9-15-december-2026-1200x1571.jpg"
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/panda-weekly-16-22-december-2026-1200x1571.jpg"
         }
       ],
       "page_source": "3orod"
     },
     "danube": {
       "officialUrl": "https://www.danube.sa/en/offers",
-      "title_en": "Danube Western Region Weekly 9 15 December 2026",
-      "title_ar": "عروض الدانوب — 2026-12-09 إلى 2026-12-15",
+      "title_en": "Danube 9 16 December 2026",
+      "title_ar": "عروض الدانوب — 2026-12-09 إلى 2026-12-16",
       "start_date": "2026-12-09",
-      "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-15T09:44:11.913Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/danube-western-region-weekly-9-15-december-2026/",
+      "end_date": "2026-12-16",
+      "discoveredAt": "2026-12-16T05:44:53.757Z",
+      "fullflyerUrl": "https://3orod.net/sa/offers/danube-9-16-december-2026/",
       "pages": [
         {
           "page_number": 1,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/danube-western-region-weekly-9-15-december-2026-1200x1697.jpg"
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/danube-9-16-december-2026-1200x1200.jpg"
         }
       ],
       "page_source": "3orod"
     },
     "tamimi": {
       "officialUrl": "https://www.tamimimarkets.com/",
-      "title_en": "Tamimi Markets 9 15 December 2026",
-      "title_ar": "عروض التميمي — 2026-12-09 إلى 2026-12-15",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-15T09:44:11.913Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/tamimi-markets-9-15-december-2026/",
+      "title_en": "Tamimi Markets 16 22 December 2026",
+      "title_ar": "عروض التميمي — 2026-12-16 إلى 2026-12-22",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "discoveredAt": "2026-12-16T05:44:53.757Z",
+      "fullflyerUrl": "https://3orod.net/sa/offers/tamimi-markets-16-22-december-2026/",
       "pages": [
         {
           "page_number": 1,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/tamimi-markets-9-15-december-2026-1200x1651.jpg"
-        },
-        {
-          "page_number": 2,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/tamimi-markets-9-15-december-2026-2-745x1024.jpg"
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/tamimi-markets-16-22-december-2026-1200x1651.jpg"
         }
       ],
       "page_source": "3orod"
     },
     "othaim": {
       "officialUrl": "https://www.othaimmarkets.com/",
-      "title_en": "Othaim 9 15 December 2026",
-      "title_ar": "عروض العثيم — 2026-12-09 إلى 2026-12-15",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-15T09:44:11.913Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/othaim-9-15-december-2026/",
+      "title_en": "Othaim Corner 16 22 December 2026",
+      "title_ar": "عروض العثيم — 2026-12-16 إلى 2026-12-22",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "discoveredAt": "2026-12-16T05:44:53.757Z",
+      "fullflyerUrl": "https://3orod.net/sa/offers/othaim-corner-16-22-december-2026/",
       "pages": [
         {
           "page_number": 1,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/othaim-9-15-december-2026-1200x1572.jpg"
-        },
-        {
-          "page_number": 2,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/othaim-9-15-december-2026-4-1024x1024.jpg"
-        },
-        {
-          "page_number": 3,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/othaim-9-15-december-2026-3-1024x1024.jpg"
-        },
-        {
-          "page_number": 4,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/othaim-9-15-december-2026-2-1024x1024.jpg"
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/othaim-corner-16-22-december-2026-1200x1572.jpg"
         }
       ],
       "page_source": "3orod"
     },
     "nesto": {
       "officialUrl": "https://www.nestohypermarket.com/",
-      "title_en": "Nesto Mega Price Drop At Nesto Villagio Mall 8 15 December 2026",
-      "title_ar": "عروض نستو — 2026-12-08 إلى 2026-12-15",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-15T09:44:11.913Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/nesto-mega-price-drop-at-nesto-villagio-mall-8-15-december-2026/",
-      "pages": [
-        {
-          "page_number": 1,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/nesto-mega-price-drop-at-nesto-villagio-mall-8-15-december-2026-1200x1662.jpg"
-        }
-      ],
-      "page_source": "3orod"
+      "title_en": "Mega Deals in Nesto Saudi Arabia from 16 to 22 December 2026",
+      "title_ar": "عروض نستو — 2026-12-16 إلى 2026-12-22",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "discoveredAt": "2026-12-16T05:44:53.757Z",
+      "fullflyerUrl": "https://www.fullflyer.com/sa-en-offers/nesto/catalogs/90153-pdf",
+      "catalog_id": "90153"
     },
     "farm": {
       "officialUrl": "https://www.farm.com.sa/",
-      "title_en": "Farm Superstores 10 17 December 2026",
-      "title_ar": "عروض المزرعة — 2026-12-10 إلى 2026-12-17",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-17",
-      "discoveredAt": "2026-12-15T09:44:11.913Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/farm-superstores-10-17-december-2026/",
+      "title_en": "Farm Superstores Weekly 16 22 December 2026",
+      "title_ar": "عروض المزرعة — 2026-12-16 إلى 2026-12-22",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "discoveredAt": "2026-12-16T05:44:53.757Z",
+      "fullflyerUrl": "https://3orod.net/sa/offers/farm-superstores-weekly-16-22-december-2026/",
       "pages": [
         {
           "page_number": 1,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/farm-superstores-10-17-december-2026-1200x1500.jpg"
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/farm-superstores-weekly-16-22-december-2026-1200x1596.jpg"
         }
       ],
       "page_source": "3orod"
     },
     "bindawood": {
       "officialUrl": "https://www.bindawood.com/",
-      "title_en": "Bindawood Western Region Weekly Offers 9 15 December 2026",
-      "title_ar": "عروض بن داود — 2026-12-09 إلى 2026-12-15",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-15",
-      "discoveredAt": "2026-12-15T09:44:11.913Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/bindawood-western-region-weekly-offers-9-15-december-2026/",
-      "pages": [
-        {
-          "page_number": 1,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/bindawood-western-region-weekly-offers-9-15-december-2026-1200x1600.jpg"
-        }
-      ],
-      "page_source": "3orod"
+      "title_en": "Best Deals in Bin Dawood Saudi Arabia from 30 September to 6 October 2026",
+      "title_ar": "عروض بن داود — 2026-09-30 إلى 2026-10-06",
+      "start_date": "2026-09-30",
+      "end_date": "2026-10-06",
+      "discoveredAt": "2026-12-16T05:44:53.757Z",
+      "fullflyerUrl": "https://www.fullflyer.com/sa-en-offers/bin-dawood/catalogs/83859-pdf",
+      "catalog_id": "83859"
     }
   },
-  "discoveredAt": "2026-12-15T09:44:11.913Z"
+  "discoveredAt": "2026-12-16T05:44:53.757Z"
 }
