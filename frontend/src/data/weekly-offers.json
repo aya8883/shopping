@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T04:28:59.312Z",
+  "syncedAt": "2026-12-18T12:12:49.304Z",
   "source": "weekly_flyer_engine_v2",
   "attribution": "Flyer-sourced prices from improved OCR matching + curated leaflet hotspots. Store tweaks create cross-chain spread for Smart Basket.",
   "stores": {
@@ -584,10 +584,10 @@
       ]
     },
     "othaim": {
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-24",
-      "title_en": "Othaim 17 24 December 2026",
-      "title_ar": "عروض العثيم — 2026-12-17 إلى 2026-12-24",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-25",
+      "title_en": "Othaim 18 25 December 2026",
+      "title_ar": "عروض العثيم — 2026-12-18 إلى 2026-12-25",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
