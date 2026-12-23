@@ -1,13 +1,13 @@
 {
-  "syncedAt": "2026-12-22T22:52:58.326Z",
+  "syncedAt": "2026-12-23T05:14:03.723Z",
   "source": "weekly_flyer_engine_v2",
   "attribution": "Flyer-sourced prices from improved OCR matching + curated leaflet hotspots. Store tweaks create cross-chain spread for Smart Basket.",
   "stores": {
     "carrefour": {
       "start_date": "2026-12-16",
       "end_date": "2026-12-22",
-      "title_en": "Super Deals in Carrefour Saudi Arabia from 16 to 22 December 2026",
-      "title_ar": "عروض كارفور — 2026-12-16 إلى 2026-12-22",
+      "title_en": "Carrefour 9 November 2026",
+      "title_ar": "عروض كارفور",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -120,10 +120,10 @@
       ]
     },
     "lulu": {
-      "start_date": "2026-12-16",
+      "start_date": "2026-11-29",
       "end_date": "2026-12-31",
-      "title_en": "Digitech Deals in Lulu Saudi Arabia from 16 to 31 December 2026",
-      "title_ar": "عروض لولو — 2026-12-16 إلى 2026-12-31",
+      "title_en": "Lulu 29 November 31 December 2026",
+      "title_ar": "عروض لولو — 2026-11-29 إلى 2026-12-31",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -584,10 +584,10 @@
       ]
     },
     "othaim": {
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-22",
-      "title_en": "Othaim Season Offers in Othaim Markets Saudi Arabia from 16 to 22 December 2026",
-      "title_ar": "عروض العثيم — 2026-12-16 إلى 2026-12-22",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-29",
+      "title_en": "Othaim Corner 23 29 December 2026",
+      "title_ar": "عروض العثيم — 2026-12-23 إلى 2026-12-29",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -700,10 +700,10 @@
       ]
     },
     "nesto": {
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-22",
-      "title_en": "Mega Deals in Nesto Saudi Arabia from 16 to 22 December 2026",
-      "title_ar": "عروض نستو — 2026-12-16 إلى 2026-12-22",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-29",
+      "title_en": "Nesto Big Year End Deals Even Bigger Savings At Nesto Villagio Mall 22 29 December 2026",
+      "title_ar": "عروض نستو — 2026-12-22 إلى 2026-12-29",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -816,10 +816,10 @@
       ]
     },
     "farm": {
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-22",
-      "title_en": "End of the Year in Farm markets Saudi Arabia from 16 to 22 December 2026",
-      "title_ar": "عروض المزرعة — 2026-12-16 إلى 2026-12-22",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-29",
+      "title_en": "Farm Superstores Weekly 23 29 December 2026",
+      "title_ar": "عروض المزرعة — 2026-12-23 إلى 2026-12-29",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
