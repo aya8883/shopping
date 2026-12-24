@@ -7,7 +7,7 @@
       "title_ar": "عروض كارفور — 2026-12-23 إلى 2026-12-29",
       "start_date": "2026-12-23",
       "end_date": "2026-12-29",
-      "discoveredAt": "2026-12-24T05:20:09.466Z",
+      "discoveredAt": "2026-12-24T13:29:45.655Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/carrefour-23-29-december-2026/",
       "pages": [
         {
@@ -27,7 +27,7 @@
       "title_ar": "عروض لولو — 2026-12-24 إلى 2026-12-26",
       "start_date": "2026-12-24",
       "end_date": "2026-12-26",
-      "discoveredAt": "2026-12-24T05:20:09.466Z",
+      "discoveredAt": "2026-12-24T13:29:45.655Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/lulu-24-26-december-2026/",
       "pages": [
         {
@@ -36,6 +36,10 @@
         },
         {
           "page_number": 2,
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/lulu-24-26-december-2026-3-819x1024.jpg"
+        },
+        {
+          "page_number": 3,
           "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/lulu-24-26-december-2026-2-819x1024.jpg"
         }
       ],
@@ -47,7 +51,7 @@
       "title_ar": "عروض بنده — 2026-12-23 إلى 2026-12-29",
       "start_date": "2026-12-23",
       "end_date": "2026-12-29",
-      "discoveredAt": "2026-12-24T05:20:09.466Z",
+      "discoveredAt": "2026-12-24T13:29:45.655Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/panda-weekly-23-29-december-2026/",
       "pages": [
         {
@@ -63,7 +67,7 @@
       "title_ar": "عروض الدانوب — 2026-12-23 إلى 2026-12-29",
       "start_date": "2026-12-23",
       "end_date": "2026-12-29",
-      "discoveredAt": "2026-12-24T05:20:09.466Z",
+      "discoveredAt": "2026-12-24T13:29:45.655Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/danube-western-region-weekly-23-29-december-2026/",
       "pages": [
         {
@@ -79,7 +83,7 @@
       "title_ar": "عروض التميمي — 2026-12-23 إلى 2026-12-29",
       "start_date": "2026-12-23",
       "end_date": "2026-12-29",
-      "discoveredAt": "2026-12-24T05:20:09.466Z",
+      "discoveredAt": "2026-12-24T13:29:45.655Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/tamimi-markets-23-29-december-2026/",
       "pages": [
         {
@@ -95,7 +99,7 @@
       "title_ar": "عروض العثيم — 2026-12-23 إلى 2026-12-29",
       "start_date": "2026-12-23",
       "end_date": "2026-12-29",
-      "discoveredAt": "2026-12-24T05:20:09.466Z",
+      "discoveredAt": "2026-12-24T13:29:45.655Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/othaim-23-29-december-2026/",
       "pages": [
         {
@@ -109,6 +113,10 @@
         {
           "page_number": 3,
           "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/othaim-23-29-december-2026-2-1024x1024.jpg"
+        },
+        {
+          "page_number": 4,
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/othaim-23-29-december-2026-5-819x1024.jpg"
         }
       ],
       "page_source": "3orod"
@@ -119,7 +127,7 @@
       "title_ar": "عروض نستو — 2026-12-22 إلى 2026-12-29",
       "start_date": "2026-12-22",
       "end_date": "2026-12-29",
-      "discoveredAt": "2026-12-24T05:20:09.466Z",
+      "discoveredAt": "2026-12-24T13:29:45.655Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/nesto-big-year-end-deals-even-bigger-savings-at-nesto-villagio-mall-22-29-december-2026/",
       "pages": [
         {
@@ -131,16 +139,20 @@
     },
     "farm": {
       "officialUrl": "https://www.farm.com.sa/",
-      "title_en": "Farm Superstores Weekly 23 29 December 2026",
-      "title_ar": "عروض المزرعة — 2026-12-23 إلى 2026-12-29",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-29",
-      "discoveredAt": "2026-12-24T05:20:09.466Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/farm-superstores-weekly-23-29-december-2026/",
+      "title_en": "Farm Superstores 24 31 December 2026",
+      "title_ar": "عروض المزرعة — 2026-12-24 إلى 2026-12-31",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-31",
+      "discoveredAt": "2026-12-24T13:29:45.655Z",
+      "fullflyerUrl": "https://3orod.net/sa/offers/farm-superstores-24-31-december-2026/",
       "pages": [
         {
           "page_number": 1,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/farm-superstores-weekly-23-29-december-2026-1200x1596.jpg"
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/farm-superstores-24-31-december-2026-1200x1500.jpg"
+        },
+        {
+          "page_number": 2,
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/farm-superstores-24-31-december-2026-2-819x1024.jpg"
         }
       ],
       "page_source": "3orod"
@@ -151,7 +163,7 @@
       "title_ar": "عروض بن داود — 2026-12-23 إلى 2026-12-29",
       "start_date": "2026-12-23",
       "end_date": "2026-12-29",
-      "discoveredAt": "2026-12-24T05:20:09.466Z",
+      "discoveredAt": "2026-12-24T13:29:45.655Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/bindawood-western-region-weekly-offers-23-29-december-2026/",
       "pages": [
         {
@@ -162,5 +174,5 @@
       "page_source": "3orod"
     }
   },
-  "discoveredAt": "2026-12-24T05:20:09.466Z"
+  "discoveredAt": "2026-12-24T13:29:45.655Z"
 }
