@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-26T05:01:50.312Z",
+  "syncedAt": "2026-12-26T12:39:28.536Z",
   "source": "weekly_flyer_engine_v2",
   "attribution": "Flyer-sourced prices from improved OCR matching + curated leaflet hotspots. Store tweaks create cross-chain spread for Smart Basket.",
   "stores": {
@@ -700,10 +700,10 @@
       ]
     },
     "nesto": {
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-29",
-      "title_en": "Nesto Big Year End Deals Even Bigger Savings At Nesto Villagio Mall 22 29 December 2026",
-      "title_ar": "عروض نستو — 2026-12-22 إلى 2026-12-29",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-30",
+      "title_en": "Nesto One More Big Surprise Before The Year Ends Al Hasa 26 30 December 2026",
+      "title_ar": "عروض نستو — 2026-12-26 إلى 2026-12-30",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
