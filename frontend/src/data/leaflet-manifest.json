@@ -1,19 +1,23 @@
 {
-  "syncedAt": "2026-12-29T23:16:45.988Z",
+  "syncedAt": "2026-12-30T05:31:14.702Z",
   "attribution": "Weekly flyer images from FullFlyer/ilofo when current; otherwise 3orod.net store weeklies. Product grid prices remain illustrative until retailer feeds are connected.",
   "stores": {
     "carrefour": {
       "officialUrl": "https://www.carrefourksa.com/mafsau/en/c/Offers",
-      "title_en": "Carrefour 23 29 December 2026",
-      "title_ar": "عروض كارفور — 2026-12-23 إلى 2026-12-29",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-29",
-      "discoveredAt": "2026-12-29T23:16:45.953Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/carrefour-23-29-december-2026/",
+      "title_en": "Carrefour 25 December 1 January 2027",
+      "title_ar": "عروض كارفور — 2027-12-25 إلى 2027-01-01",
+      "start_date": "2027-12-25",
+      "end_date": "2027-01-01",
+      "discoveredAt": "2026-12-30T05:31:14.667Z",
+      "fullflyerUrl": "https://3orod.net/sa/offers/carrefour-25-december-1-january-2027/",
       "pages": [
         {
           "page_number": 1,
           "image_url": "/leaflets/carrefour/page-1.jpg"
+        },
+        {
+          "page_number": 2,
+          "image_url": "/leaflets/carrefour/page-2.jpg"
         }
       ],
       "page_source": "official_override"
@@ -24,7 +28,7 @@
       "title_ar": "عروض لولو — 2026-12-27 إلى 2026-12-30",
       "start_date": "2026-12-27",
       "end_date": "2026-12-30",
-      "discoveredAt": "2026-12-29T23:16:45.953Z",
+      "discoveredAt": "2026-12-30T05:31:14.667Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/lulu-27-30-december-2026/",
       "pages": [
         {
@@ -40,12 +44,12 @@
     },
     "panda": {
       "officialUrl": "https://www.panda.com.sa/en/offers",
-      "title_en": "Panda Weekly 23 29 December 2026",
-      "title_ar": "عروض بنده — 2026-12-23 إلى 2026-12-29",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-29",
-      "discoveredAt": "2026-12-29T23:16:45.953Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/panda-weekly-23-29-december-2026/",
+      "title_en": "Panda Weekly 30 December 5 January 2027",
+      "title_ar": "عروض بنده — 2027-12-30 إلى 2027-01-05",
+      "start_date": "2027-12-30",
+      "end_date": "2027-01-05",
+      "discoveredAt": "2026-12-30T05:31:14.667Z",
+      "fullflyerUrl": "https://3orod.net/sa/offers/panda-weekly-30-december-5-january-2027/",
       "pages": [
         {
           "page_number": 1,
@@ -76,7 +80,7 @@
       "title_ar": "عروض التميمي — 2026-12-24 إلى 2026-12-31",
       "start_date": "2026-12-24",
       "end_date": "2026-12-31",
-      "discoveredAt": "2026-12-29T23:16:45.953Z",
+      "discoveredAt": "2026-12-30T05:31:14.667Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/tamimi-markets-24-31-december-2026/",
       "pages": [
         {
@@ -88,12 +92,12 @@
     },
     "othaim": {
       "officialUrl": "https://www.othaimmarkets.com/",
-      "title_en": "Othaim Corner 23 29 December 2026",
-      "title_ar": "عروض العثيم — 2026-12-23 إلى 2026-12-29",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-29",
-      "discoveredAt": "2026-12-29T23:16:45.953Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/othaim-corner-23-29-december-2026/",
+      "title_en": "Othaim Corner 30 December 5 January 2027",
+      "title_ar": "عروض العثيم — 2027-12-30 إلى 2027-01-05",
+      "start_date": "2027-12-30",
+      "end_date": "2027-01-05",
+      "discoveredAt": "2026-12-30T05:31:14.667Z",
+      "fullflyerUrl": "https://3orod.net/sa/offers/othaim-corner-30-december-5-january-2027/",
       "pages": [
         {
           "page_number": 1,
@@ -108,7 +112,7 @@
       "title_ar": "عروض نستو — 2027-12-29 إلى 2027-01-05",
       "start_date": "2027-12-29",
       "end_date": "2027-01-05",
-      "discoveredAt": "2026-12-29T23:16:45.953Z",
+      "discoveredAt": "2026-12-30T05:31:14.667Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/nesto-welcome-2027-with-mega-deals-at-nesto-villagio-mall-29-december-5-january-2027/",
       "pages": [
         {
@@ -124,7 +128,7 @@
       "title_ar": "عروض المزرعة — 2026-12-24 إلى 2026-12-31",
       "start_date": "2026-12-24",
       "end_date": "2026-12-31",
-      "discoveredAt": "2026-12-29T23:16:45.953Z",
+      "discoveredAt": "2026-12-30T05:31:14.667Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/farm-superstores-24-31-december-2026/",
       "pages": [
         {

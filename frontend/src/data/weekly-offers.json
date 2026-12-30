@@ -1,13 +1,13 @@
 {
-  "syncedAt": "2026-12-29T23:16:47.443Z",
+  "syncedAt": "2026-12-30T05:31:22.989Z",
   "source": "weekly_flyer_engine_v2",
   "attribution": "Flyer-sourced prices from improved OCR matching + curated leaflet hotspots. Store tweaks create cross-chain spread for Smart Basket.",
   "stores": {
     "carrefour": {
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-29",
-      "title_en": "Carrefour 23 29 December 2026",
-      "title_ar": "عروض كارفور — 2026-12-23 إلى 2026-12-29",
+      "start_date": "2027-12-25",
+      "end_date": "2027-01-01",
+      "title_en": "Carrefour 25 December 1 January 2027",
+      "title_ar": "عروض كارفور — 2027-12-25 إلى 2027-01-01",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -236,10 +236,10 @@
       ]
     },
     "panda": {
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-29",
-      "title_en": "Panda Weekly 23 29 December 2026",
-      "title_ar": "عروض بنده — 2026-12-23 إلى 2026-12-29",
+      "start_date": "2027-12-30",
+      "end_date": "2027-01-05",
+      "title_en": "Panda Weekly 30 December 5 January 2027",
+      "title_ar": "عروض بنده — 2027-12-30 إلى 2027-01-05",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -584,10 +584,10 @@
       ]
     },
     "othaim": {
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-29",
-      "title_en": "Othaim Corner 23 29 December 2026",
-      "title_ar": "عروض العثيم — 2026-12-23 إلى 2026-12-29",
+      "start_date": "2027-12-30",
+      "end_date": "2027-01-05",
+      "title_en": "Othaim Corner 30 December 5 January 2027",
+      "title_ar": "عروض العثيم — 2027-12-30 إلى 2027-01-05",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
