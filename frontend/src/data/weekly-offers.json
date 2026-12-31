@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-31T05:31:03.095Z",
+  "syncedAt": "2026-12-31T14:02:49.566Z",
   "source": "weekly_flyer_engine_v2",
   "attribution": "Flyer-sourced prices from improved OCR matching + curated leaflet hotspots. Store tweaks create cross-chain spread for Smart Basket.",
   "stores": {
@@ -120,10 +120,10 @@
       ]
     },
     "lulu": {
-      "start_date": "2026-11-29",
-      "end_date": "2026-12-31",
-      "title_en": "Lulu 29 November 31 December 2026",
-      "title_ar": "عروض لولو — 2026-11-29 إلى 2026-12-31",
+      "start_date": "2027-12-30",
+      "end_date": "2027-01-05",
+      "title_en": "Lulu 30 December 5 January 2027",
+      "title_ar": "عروض لولو — 2027-12-30 إلى 2027-01-05",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -584,10 +584,10 @@
       ]
     },
     "othaim": {
-      "start_date": "2027-01-05",
-      "end_date": "2027-01-30",
-      "title_en": "Othaim 5 30 January 2027",
-      "title_ar": "عروض العثيم — 2027-01-05 إلى 2027-01-30",
+      "start_date": "2027-12-30",
+      "end_date": "2027-01-05",
+      "title_en": "Othaim 30 December 5 January 2027",
+      "title_ar": "عروض العثيم — 2027-12-30 إلى 2027-01-05",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
