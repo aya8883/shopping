@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-31T14:02:49.566Z",
+  "syncedAt": "2026-12-31T23:16:51.312Z",
   "source": "weekly_flyer_engine_v2",
   "attribution": "Flyer-sourced prices from improved OCR matching + curated leaflet hotspots. Store tweaks create cross-chain spread for Smart Basket.",
   "stores": {
@@ -120,10 +120,10 @@
       ]
     },
     "lulu": {
-      "start_date": "2027-12-30",
-      "end_date": "2027-01-05",
-      "title_en": "Lulu 30 December 5 January 2027",
-      "title_ar": "عروض لولو — 2027-12-30 إلى 2027-01-05",
+      "start_date": "2027-12-31",
+      "end_date": "2027-01-16",
+      "title_en": "Lulu 31 December 16 January 2027",
+      "title_ar": "عروض لولو — 2027-12-31 إلى 2027-01-16",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -468,10 +468,10 @@
       ]
     },
     "tamimi": {
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-31",
-      "title_en": "Tamimi Markets 24 31 December 2026",
-      "title_ar": "عروض التميمي — 2026-12-24 إلى 2026-12-31",
+      "start_date": "2027-12-30",
+      "end_date": "2027-01-05",
+      "title_en": "Tamimi Markets 30 December 5 January 2027",
+      "title_ar": "عروض التميمي — 2027-12-30 إلى 2027-01-05",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -816,10 +816,10 @@
       ]
     },
     "farm": {
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-31",
-      "title_en": "Farm Superstores 24 31 December 2026",
-      "title_ar": "عروض المزرعة — 2026-12-24 إلى 2026-12-31",
+      "start_date": "2027-12-31",
+      "end_date": "2027-01-07",
+      "title_en": "Farm Superstores 31 December 7 January 2027",
+      "title_ar": "عروض المزرعة — 2027-12-31 إلى 2027-01-07",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
