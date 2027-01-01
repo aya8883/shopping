@@ -1,13 +1,13 @@
 {
-  "syncedAt": "2027-01-01T05:51:53.846Z",
+  "syncedAt": "2027-01-01T14:42:00.865Z",
   "source": "weekly_flyer_engine_v2",
   "attribution": "Flyer-sourced prices from improved OCR matching + curated leaflet hotspots. Store tweaks create cross-chain spread for Smart Basket.",
   "stores": {
     "carrefour": {
-      "start_date": "2027-12-25",
-      "end_date": "2027-01-01",
-      "title_en": "Carrefour 25 December 1 January 2027",
-      "title_ar": "عروض كارفور — 2027-12-25 إلى 2027-01-01",
+      "start_date": "2027-12-30",
+      "end_date": "2027-01-05",
+      "title_en": "Carrefour 30 December 5 January 2027",
+      "title_ar": "عروض كارفور — 2027-12-30 إلى 2027-01-05",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",
@@ -585,9 +585,9 @@
     },
     "othaim": {
       "start_date": "2027-12-30",
-      "end_date": "2027-01-05",
-      "title_en": "Othaim 30 December 5 January 2027",
-      "title_ar": "عروض العثيم — 2027-12-30 إلى 2027-01-05",
+      "end_date": "2027-01-12",
+      "title_en": "Othaim 30 December 12 January 2027",
+      "title_ar": "عروض العثيم — 2027-12-30 إلى 2027-01-12",
       "offers": [
         {
           "productId": "44444444-4444-4444-4444-444444444001",

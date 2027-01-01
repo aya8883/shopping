@@ -3,20 +3,16 @@
   "stores": {
     "carrefour": {
       "officialUrl": "https://www.carrefourksa.com/mafsau/en/c/Offers",
-      "title_en": "Carrefour 25 December 1 January 2027",
-      "title_ar": "عروض كارفور — 2027-12-25 إلى 2027-01-01",
-      "start_date": "2027-12-25",
-      "end_date": "2027-01-01",
-      "discoveredAt": "2027-01-01T05:51:49.965Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/carrefour-25-december-1-january-2027/",
+      "title_en": "Carrefour 30 December 5 January 2027",
+      "title_ar": "عروض كارفور — 2027-12-30 إلى 2027-01-05",
+      "start_date": "2027-12-30",
+      "end_date": "2027-01-05",
+      "discoveredAt": "2027-01-01T14:41:58.866Z",
+      "fullflyerUrl": "https://3orod.net/sa/offers/carrefour-30-december-5-january-2027/",
       "pages": [
         {
           "page_number": 1,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/carrefour-25-december-1-january-2027-1200x1500.jpg"
-        },
-        {
-          "page_number": 2,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/carrefour-25-december-1-january-2027-2-819x1024.jpg"
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/carrefour-30-december-5-january-2027-1200x1574.jpg"
         }
       ],
       "page_source": "3orod"
@@ -27,7 +23,7 @@
       "title_ar": "عروض لولو — 2027-12-31 إلى 2027-01-16",
       "start_date": "2027-12-31",
       "end_date": "2027-01-16",
-      "discoveredAt": "2027-01-01T05:51:49.965Z",
+      "discoveredAt": "2027-01-01T14:41:58.866Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/lulu-31-december-16-january-2027/",
       "pages": [
         {
@@ -43,7 +39,7 @@
       "title_ar": "عروض بنده — 2027-12-30 إلى 2027-01-05",
       "start_date": "2027-12-30",
       "end_date": "2027-01-05",
-      "discoveredAt": "2027-01-01T05:51:49.965Z",
+      "discoveredAt": "2027-01-01T14:41:58.866Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/panda-weekly-30-december-5-january-2027/",
       "pages": [
         {
@@ -59,7 +55,7 @@
       "title_ar": "عروض الدانوب — 2027-12-30 إلى 2027-01-12",
       "start_date": "2027-12-30",
       "end_date": "2027-01-12",
-      "discoveredAt": "2027-01-01T05:51:49.965Z",
+      "discoveredAt": "2027-01-01T14:41:58.866Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/danube-western-region-30-december-12-january-2027/",
       "pages": [
         {
@@ -75,7 +71,7 @@
       "title_ar": "عروض التميمي — 2027-12-30 إلى 2027-01-05",
       "start_date": "2027-12-30",
       "end_date": "2027-01-05",
-      "discoveredAt": "2027-01-01T05:51:49.965Z",
+      "discoveredAt": "2027-01-01T14:41:58.866Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/tamimi-markets-30-december-5-january-2027/",
       "pages": [
         {
@@ -91,20 +87,20 @@
     },
     "othaim": {
       "officialUrl": "https://www.othaimmarkets.com/",
-      "title_en": "Othaim 30 December 5 January 2027",
-      "title_ar": "عروض العثيم — 2027-12-30 إلى 2027-01-05",
+      "title_en": "Othaim 30 December 12 January 2027",
+      "title_ar": "عروض العثيم — 2027-12-30 إلى 2027-01-12",
       "start_date": "2027-12-30",
-      "end_date": "2027-01-05",
-      "discoveredAt": "2027-01-01T05:51:49.965Z",
-      "fullflyerUrl": "https://3orod.net/sa/offers/othaim-30-december-5-january-2027/",
+      "end_date": "2027-01-12",
+      "discoveredAt": "2027-01-01T14:41:58.866Z",
+      "fullflyerUrl": "https://3orod.net/sa/offers/othaim-30-december-12-january-2027/",
       "pages": [
         {
           "page_number": 1,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/othaim-30-december-5-january-2027-1200x1572.jpg"
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/othaim-30-december-12-january-2027-1200x1628.jpg"
         },
         {
           "page_number": 2,
-          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2026/12/othaim-30-december-5-january-2027-2-1024x1024.jpg"
+          "image_url": "https://3orod.net/sa/wp-content/uploads/sites/2/2027/01/othaim-30-december-12-january-2027-2-1024x1024.jpg"
         }
       ],
       "page_source": "3orod"
@@ -115,7 +111,7 @@
       "title_ar": "عروض نستو — 2027-12-29 إلى 2027-01-05",
       "start_date": "2027-12-29",
       "end_date": "2027-01-05",
-      "discoveredAt": "2027-01-01T05:51:49.965Z",
+      "discoveredAt": "2027-01-01T14:41:58.866Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/nesto-welcome-2027-with-mega-deals-at-nesto-villagio-mall-29-december-5-january-2027/",
       "pages": [
         {
@@ -131,7 +127,7 @@
       "title_ar": "عروض المزرعة — 2027-12-31 إلى 2027-01-07",
       "start_date": "2027-12-31",
       "end_date": "2027-01-07",
-      "discoveredAt": "2027-01-01T05:51:49.965Z",
+      "discoveredAt": "2027-01-01T14:41:58.866Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/farm-superstores-31-december-7-january-2027/",
       "pages": [
         {
@@ -151,7 +147,7 @@
       "title_ar": "عروض بن داود — 2027-12-30 إلى 2027-01-06",
       "start_date": "2027-12-30",
       "end_date": "2027-01-06",
-      "discoveredAt": "2027-01-01T05:51:49.965Z",
+      "discoveredAt": "2027-01-01T14:41:58.866Z",
       "fullflyerUrl": "https://3orod.net/sa/offers/bindawood-western-region-weekly-offers-30-december-6-january-2027/",
       "pages": [
         {
@@ -162,5 +158,5 @@
       "page_source": "3orod"
     }
   },
-  "discoveredAt": "2027-01-01T05:51:49.965Z"
+  "discoveredAt": "2027-01-01T14:41:58.866Z"
 }
